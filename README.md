@@ -1,0 +1,2 @@
+# Sayang-akuu
+Semangatt cintakuu
